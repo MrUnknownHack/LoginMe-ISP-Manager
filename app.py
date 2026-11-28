@@ -1,7 +1,7 @@
 ﻿import os
 os.makedirs('templates', exist_ok=True)
 os.makedirs('static', exist_ok=True)
-if not os.path.exists('templates/login.html'):
+if True:
     open('templates/login.html', 'w', encoding='utf-8').write(r'''<!DOCTYPE html>
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Login.Me — Next-Gen ISP Cloud</title>
@@ -48,7 +48,7 @@ function draw(){x.fillStyle='rgba(5,11,24,0.25)';x.fillRect(0,0,w,h);pts.forEach
 </script></body></html>
 
 ''')
-if not os.path.exists('templates/index.html'):
+if True:
     open('templates/index.html', 'w', encoding='utf-8').write(r'''<!DOCTYPE html>
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Login.Me ISP Manager v2.0</title><link rel="stylesheet" href="/static/style.css"><link rel="manifest" href="/static/manifest.json"></head>
@@ -253,7 +253,7 @@ function openOffCash(){
     });
 }
 </script></body></html>''')
-if not os.path.exists('templates/check.html'):
+if True:
     open('templates/check.html', 'w', encoding='utf-8').write(r'''<!DOCTYPE html>
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Login.Me Customer Portal</title><link rel="stylesheet" href="/static/style.css"></head>
@@ -277,7 +277,7 @@ if not os.path.exists('templates/check.html'):
     <div style="margin-top:16px;font-size:11px;color:#94a3b8;">Created &amp; Powered by <strong>Muzammal.H</strong></div>
 </div></body></html>
 ''')
-if not os.path.exists('static/style.css'):
+if True:
     open('static/style.css', 'w', encoding='utf-8').write(r'''* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
 body { background: #f8fafc; color: #0f172a; display: flex; min-height: 100vh; }
 .sidebar { width: 250px; background: #0f172a; color: #cbd5e1; display: flex; flex-direction: column; position: fixed; inset: 0 auto 0 0; z-index: 60; transition: 0.25s; }
@@ -684,5 +684,6 @@ def officer_cash():
 
 if __name__ == '__main__':
     init_db(); app.run(host='0.0.0.0', port=5000, debug=False)
+
 
 
