@@ -69,6 +69,8 @@ def sync_mikrotik(pppoe_user, enable=True):
         connection.disconnect(); return "MikroTik Synced!"
     except Exception as e: return f"MT Err: {str(e)[:25]}"
 
+init_db()
+
 @app.route('/login', methods=['GET', 'POST'])
 def login():
     cfg = get_settings(); err = ''
@@ -354,3 +356,4 @@ def officer_cash():
 
 if __name__ == '__main__':
     init_db(); app.run(host='0.0.0.0', port=5000, debug=False)
+
