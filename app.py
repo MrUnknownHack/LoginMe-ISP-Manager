@@ -686,6 +686,12 @@ def officer_cash():
     return jsonify([dict(r) for r in rows])
 
 init_db()
+
+@app.errorhandler(Exception)
+def mh_err(e):
+    import traceback
+    return f'<pre>{traceback.format_exc()}</pre>', 500
+
 if __name__ == '__main__':
     init_db(); app.run(host='0.0.0.0', port=5000, debug=False)
 
