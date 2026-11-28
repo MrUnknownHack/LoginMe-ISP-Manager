@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+_mh_tmp.py
+backups/
+wa_auth/

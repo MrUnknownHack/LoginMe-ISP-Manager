@@ -1,0 +1,4 @@
+flask
+requests
+routeros-api
+gunicorn
